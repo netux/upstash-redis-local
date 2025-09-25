@@ -65,7 +65,7 @@ func (s *Server) requestHandler(ctx *fasthttp.RequestCtx) {
 	case "":
 		s.handleSingleExecute(ctx)
 		return
-	case "/pipeline":
+	case "pipeline":
 		s.handlePipelineExecute(ctx)
 		return
 	default:
